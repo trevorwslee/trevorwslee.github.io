@@ -3,7 +3,7 @@
 
 I have more than 30 years of application / system development working experience in Java and (in recent years) in Python.
 
-Because of my passion for software development, I have many other [personal] development experiences for frontend, backend, Android mobile app, as well as embedded programming for micro-controllers; most of these development work you can check out from my [GitHub repos 🔗](https://github.com/trevorwslee?tab=repositories) 
+Because of my passion for software development, I have many other [personal] development experiences for frontend, backend, Android mobile app, as well as embedded programming for micro-controllers; most of these development work you can check out from my [🔗 GitHub repos](https://github.com/trevorwslee?tab=repositories) 
 
 Here are some selected personal projects of mine:
 
