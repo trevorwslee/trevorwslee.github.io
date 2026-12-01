@@ -9,7 +9,7 @@ Here are some selected personal projects of mine:
 
 * A demo website for my church (賢會沙田堂), with `/admin` interface for updating certain information shown on the website
   - Skills: AI assisted software development, Next.js, Payload CMS, TailwindCSS
-  - [🔗 賢會沙田堂 demo website](https://stc-demo-site.trevorwslee.duckdns.org/)  
+  - [🔗 賢會沙田堂 demo website](https://stc-demo-website.trevorwslee.duckdns.org/)  
 * `gen_image_ui` -- A Next.js web UI for AI image generation (and LLM chatting; add local PaddleOCR), with Python backend
   - Skills: Next.js, TypeScript, TailwindCSS, Python, FastAPI, LangChain, SQLite and Docker
   - [🔗 'gen_image_ui' Docker Hub listing](https://hub.docker.com/r/trevorwslee/gen-image-ui)
